@@ -30,7 +30,7 @@ export default function CommonMistakes() {
     <section id="mistakes" aria-labelledby="mistakes-heading" className="scroll-mt-20">
       <div className="mx-auto max-w-6xl px-6 py-24 sm:px-10">
         <Reveal>
-          <p className="text-sm font-semibold uppercase tracking-[0.25em] text-warn">03 — Common mistakes</p>
+          <p className="text-sm font-semibold uppercase tracking-[0.25em] text-warn-deep">03 — Common mistakes</p>
           <h2 id="mistakes-heading" className="mt-4 max-w-2xl font-display text-3xl font-bold sm:text-4xl">
             Where plans go wrong
           </h2>

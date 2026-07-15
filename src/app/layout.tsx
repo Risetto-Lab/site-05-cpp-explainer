@@ -28,9 +28,11 @@ export const metadata: Metadata = {
     siteName: "CPP Explainer",
     locale: "en_GB",
     type: "website",
+    images: [{ url: "/og.png", width: 1200, height: 630, alt: "What is a Construction Phase Plan? — a plain-English CDM guide" }],
   },
   twitter: {
-    card: "summary",
+    card: "summary_large_image",
+    images: ["/og.png"],
     title: "What is a Construction Phase Plan?",
     description:
       "Every UK construction project needs a Construction Phase Plan before work starts. Here's what that means, in plain English.",

@@ -5,6 +5,9 @@
   --color-ink: #12233d;
   --color-accent: #e8a33d;
   --color-warn: #c64a2c;
+  /* Text-safe darkened variants: warn/accent fail 4.5:1 on the paper bg at body sizes */
+  --color-warn-deep: #b23f24;
+  --color-accent-deep: #8f6212;
   --color-muted: #8b93a0;
   --font-display: var(--font-bricolage), ui-sans-serif, system-ui, sans-serif;
   --font-sans: var(--font-source-sans), ui-sans-serif, system-ui, sans-serif;

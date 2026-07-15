@@ -193,7 +193,7 @@ export default function StageScroller() {
 
       <div className="mx-auto max-w-6xl px-6 py-24 sm:px-10 lg:grid lg:grid-cols-[minmax(0,1fr)_220px] lg:gap-16">
         <div>
-          <p className="text-sm font-semibold uppercase tracking-[0.25em] text-warn">01 — The five stages</p>
+          <p className="text-sm font-semibold uppercase tracking-[0.25em] text-warn-deep">01 — The five stages</p>
           <h2 id="stages-heading" className="mt-4 max-w-xl font-display text-3xl font-bold sm:text-4xl">
             One plan, five stages of a project
           </h2>
@@ -241,7 +241,7 @@ export default function StageScroller() {
                     }}
                     className="rounded-xl border border-ink/10 bg-white/60 p-6 sm:p-8"
                   >
-                    <p className="text-sm font-semibold uppercase tracking-[0.2em] text-accent">
+                    <p className="text-sm font-semibold uppercase tracking-[0.2em] text-accent-deep">
                       {stage.tagline}
                     </p>
                     <h3 className="mt-2 font-display text-2xl font-bold">{stage.title}</h3>
@@ -264,7 +264,7 @@ export default function StageScroller() {
                   className={`block rounded-md px-3 py-2 text-sm transition-colors ${
                     active === i
                       ? "bg-ink font-semibold text-bg"
-                      : "text-ink/60 hover:bg-ink/5 hover:text-ink"
+                      : "text-ink/70 hover:bg-ink/5 hover:text-ink"
                   }`}
                 >
                   <span className="mr-2 font-display font-bold">{i + 1}</span>

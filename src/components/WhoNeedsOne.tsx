@@ -24,7 +24,7 @@ export default function WhoNeedsOne() {
     <section id="who-needs-one" aria-labelledby="who-heading" className="scroll-mt-20 bg-white/50">
       <div className="mx-auto max-w-6xl px-6 py-24 sm:px-10">
         <Reveal>
-          <p className="text-sm font-semibold uppercase tracking-[0.25em] text-warn">02 — Who needs one</p>
+          <p className="text-sm font-semibold uppercase tracking-[0.25em] text-warn-deep">02 — Who needs one</p>
           <h2 id="who-heading" className="mt-4 max-w-2xl font-display text-3xl font-bold sm:text-4xl">
             Every project with construction work. Yes, including yours.
           </h2>
@@ -52,7 +52,7 @@ export default function WhoNeedsOne() {
             Construction work should not start on site until the plan is in place. That timing is
             the whole point of the document.
           </p>
-          <p className="mt-6 max-w-2xl text-sm text-ink/60">
+          <p className="mt-6 max-w-2xl text-sm text-ink/70">
             This section is a plain-English summary drawn from HSE&rsquo;s publication{" "}
             <strong className="text-ink/80">L153</strong> (guidance on the CDM Regulations 2015) and{" "}
             <strong className="text-ink/80">gov.uk</strong>. For the legal wording, go to the source

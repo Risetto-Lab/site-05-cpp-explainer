@@ -25,7 +25,7 @@ export default function Hero() {
 
   return (
     <section className="mx-auto max-w-6xl px-6 pb-20 pt-24 sm:px-10 sm:pt-32">
-      <p className="text-sm font-semibold uppercase tracking-[0.25em] text-warn">
+      <p className="text-sm font-semibold uppercase tracking-[0.25em] text-warn-deep">
         CDM 2015 · A plain-English guide
       </p>
       <h1 className="mt-6 max-w-3xl font-display text-4xl font-bold leading-tight tracking-tight sm:text-6xl">
@@ -71,7 +71,7 @@ export default function Hero() {
           Who needs one?
         </a>
       </div>
-      <p className="mt-8 max-w-xl text-sm text-ink/60">
+      <p className="mt-8 max-w-xl text-sm text-ink/70">
         Summarised in plain English from public guidance — HSE&rsquo;s L153 and gov.uk. Educational
         content, not legal advice.
       </p>

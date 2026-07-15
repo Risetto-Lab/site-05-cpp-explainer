@@ -20,7 +20,7 @@ export default function GuidePage() {
   return (
     <main id="main" className="min-h-[100svh] w-full bg-bg px-6 py-28 sm:px-12">
       <div className="mx-auto max-w-3xl">
-        <span className="text-xs uppercase tracking-[0.3em] text-ink/50">Site Factory — Site 05</span>
+        <span className="text-xs uppercase tracking-[0.3em] text-ink/70">Site Factory — Site 05</span>
         <h1 className="mt-4 font-display text-4xl font-bold tracking-tight sm:text-5xl">
           CPP Explainer
         </h1>
@@ -68,7 +68,7 @@ export default function GuidePage() {
                   aria-hidden
                 />
                 <span className="text-xs font-bold text-ink/70">
-                  {c.hex} <span className="font-normal text-ink/50">— {c.label}</span>
+                  {c.hex} <span className="font-normal text-ink/70">— {c.label}</span>
                 </span>
               </div>
             ))}
@@ -118,7 +118,7 @@ export default function GuidePage() {
           </p>
         </section>
 
-        <Link href="/" className="mt-14 inline-block font-display text-lg font-bold text-warn hover:underline">
+        <Link href="/" className="mt-14 inline-block font-display text-lg font-bold text-warn-deep hover:underline">
           ← Back to the explainer
         </Link>
       </div>
